@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#19172c"><meta name="description" content="Sahasra Penumadu — Business Administration and Computer Science double-degree student. Explore projects, experiences, and achievements.">
+<title>Sahasra Penumadu — Passport to Possibility</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="experience.css?v=4">
+</head>
+<body>
+<header class="nav"><a class="brand" href="#home" aria-label="Sahasra's portfolio home"><span class="brand-icon">SP</span><span>SAHASRA <span class="brand-last">PENUMADU</span></span></a><nav aria-label="Main navigation"><a href="#journey">About</a><a href="#projects">Projects</a><a href="#experience-section">Experience</a><a href="#skills-section">Skills</a><a href="#stamps">Awards</a><a href="#contact" class="nav-contact">Connect</a></nav></header>
+<main>
+<section class="hero immersive-hero" id="home">
+<div class="hero-copy"><div class="kicker"><span class="live-dot"></span> AVAILABLE FOR SUMMER 2027</div>
+<h1>Ready for<br> <em>takeoff?</em></h1>
+<p class="hero-name">I'm Sahasra Penumadu.</p><p class="hero-desc">A Business Administration &amp; Computer Science double-degree student passionate about combining business, technology, and creative problem-solving.</p>
+<div class="hero-actions"><button class="solid" id="openPassport">Open my passport</button><a href="#journey" class="subtle">Skip to portfolio</a></div>
+<div class="hero-meta"><span>WATERLOO × LAURIER</span><span>CANADA</span></div>
+<div class="flight-status" aria-live="polite"><div class="flight-status-top"><span>CHECK-IN STATUS</span><b id="checkinStatus">READY</b></div><div class="progress-track"><div id="checkinProgress"></div></div><div id="checkinInstruction">Open the passport to begin your journey.</div></div>
+</div>
+<div class="experience" id="experience">
+  <div class="experience-toolbar"><span><i></i> PASSPORT CONTROL</span><button type="button" id="resetPassport" class="reset-control" aria-label="Reset passport experience" title="Reset experience">↻ Reset</button></div>
+  <div class="stage-viewport" id="stageViewport">
+   <div class="stage" id="stage">
+    <canvas id="flightGlobe" class="flight-globe" width="760" height="500" aria-hidden="true"></canvas>
+    <div class="spotlight"></div><div class="ground-plane"></div>
+    <div class="terminal-arch"></div>
+    <div class="gate-label"><div>GATE</div><strong>SP</strong><span>2027</span></div>
+    <div class="boarding-pass"><div class="ticket-main"><div class="ticket-logo">✳ <span>SP / JOURNEY</span></div><div class="ticket-flight"><span>FROM<br><b>IDEAS</b></span><span class="ticket-path">··········· ✈ ···········</span><span>TO<br><b>IMPACT</b></span></div><div class="ticket-meta"><span>PASSENGER <b>S. PENUMADU</b></span><span>DEPARTURE <b>2027</b></span></div></div><div class="ticket-stub"><div class="barcode"></div><span>SP 027</span></div></div>
+    <div class="scanner" id="scanner" role="button" tabindex="-1" aria-label="Scan passport" aria-disabled="true">
+      <div class="scanner-glow"></div><div class="scanner-back"></div>
+      <div class="scanner-face"><div class="scanner-brand"><span>SP</span> PASSPORT READER</div><div class="scanner-glass"><div class="glass-grid"></div><div class="scan-corner tl"></div><div class="scan-corner tr"></div><div class="scan-corner bl"></div><div class="scan-corner br"></div><div class="scanner-graphic"><span class="scan-symbol">⌑</span><b id="screenText">READY</b><small id="screenSub">PLACE PASSPORT HERE</small></div><div class="scan-beam"></div></div><div class="scanner-led"><i id="scannerLed"></i><span id="scannerDisplay">STANDBY</span></div></div><div class="scanner-foot"></div>
+    </div>
+    <div class="passport-platform"><div class="platform-face"><i></i></div></div>
+    <div class="book-position" id="bookPosition">
+     <div class="book-float" id="bookFloat">
+      <div class="book" id="book">
+       <div class="book-shadow"></div>
+       <div class="page-stack"></div>
+       <div class="book-page">
+        <div class="page-top"><b>PORTFOLIO PASSPORT</b><span>CAN</span></div>
+        <div class="passport-content" id="passportContent">
+          <div class="doc-person"><div class="avatar-mark">SP</div><div><small>NAME / NOM</small><strong>SAHASRA<br>PENUMADU</strong><small>FIELD OF STUDY</small><b>BUSINESS + CS</b><small>EDUCATION</small><b>UW &amp; WLU · 2026–2031</b></div></div><div class="page-line"></div><div class="page-note">PURPOSE OF TRAVEL<br><b>Turning ideas into impact.</b></div>
+        </div>
+        <div class="verified-stamp" id="verifiedStamp">EXPLORE<br><b>APPROVED</b><br>2027</div>
+        <div class="page-footer"><span>SP • PORTFOLIO</span><span id="pageNumber">01 / 07</span></div>
+        <div class="turn-sheet" id="turnSheet"></div>
+       </div>
+       <div class="cover" id="cover" role="button" tabindex="0" aria-label="Open passport" aria-expanded="false"><div class="cover-front">
+        <span class="cover-eyebrow">A PORTFOLIO BY</span><div class="cover-title">PASSPORT<br><span>TO POSSIBILITY</span></div><div class="cover-emblem"><div class="globe"><i></i><i></i><i></i></div><span class="emblem-spark">✦</span></div><div class="cover-name">SAHASRA<br>PENUMADU</div><div class="cover-bottom">PORTFOLIO • CANADA</div><div class="chip"><i></i></div></div>
+        <div class="cover-back"><div class="inside-title">The journey is<br>just beginning.</div><div class="inside-rule"></div><div class="inside-note">A little curiosity.<br>A lot of possibility.</div><div class="inside-stamp">SP<br>✧</div></div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+   <a class="passport-hit-link" id="passportHitLink" hidden></a>
+  </div>
+  <div class="experience-controls"><div class="passport-caption"><span class="dot-pulse"></span><span id="sceneHint">Move your mouse to explore · Tap the cover to open</span></div>
+   <div class="page-controls" id="pageControls" hidden><button id="prevPage" aria-label="Previous passport page">‹</button><span id="pageLabel">Profile</span><button id="nextPage" aria-label="Next passport page">›</button></div>
+  </div>
+</div>
+</section>
+<section class="departures section" id="departures"><div class="section-heading"><div><div class="section-label"><span class="label-dot"></span> DEPARTURE BOARD</div><h2>Choose your <em>destination.</em></h2></div><p>Explore any stop, in any order. Each destination visited adds a stamp to your passport.</p></div>
+<div class="departure-board"><div class="board-head"><span>DESTINATION</span><span>WHAT YOU'LL FIND</span><span>STATUS</span></div>
+<a class="boarding-row" href="#journey" data-dest="journey"><div><span class="airport-code">EDU</span><strong>My journey</strong></div><span>About me &amp; education</span><span class="departure-status">BOARDING</span></a>
+<a class="boarding-row" href="#projects" data-dest="projects"><div><span class="airport-code">PRJ</span><strong>My projects</strong></div><span>Software, strategy &amp; innovation</span><span class="departure-status">BOARDING</span></a>
+<a class="boarding-row" href="#experience-section" data-dest="experience-section"><div><span class="airport-code">EXP</span><strong>My experience</strong></div><span>Work, leadership &amp; community</span><span class="departure-status">BOARDING</span></a>
+<a class="boarding-row" href="#skills-section" data-dest="skills-section"><div><span class="airport-code">SKL</span><strong>My toolkit</strong></div><span>Technical, business &amp; people skills</span><span class="departure-status">BOARDING</span></a>
+<a class="boarding-row" href="#stamps" data-dest="stamps"><div><span class="airport-code">HON</span><strong>My awards</strong></div><span>Honours and milestones</span><span class="departure-status">BOARDING</span></a>
+<a class="boarding-row" href="#contact" data-dest="contact"><div><span class="airport-code">NXT</span><strong>What's next</strong></div><span>Internships &amp; connecting</span><span class="departure-status">BOARDING</span></a></div><div class="board-footer"><span><b id="stampCount">0</b> of 6 destinations visited</span><button type="button" class="text-button" id="clearVisits">Clear stamps</button></div>
+</section>
+<section class="journey section" id="journey">
+<div class="section-label"><span class="label-dot"></span> THE JOURNEY</div><div class="section-heading"><h2>Two degrees.<br><em>One direction.</em></h2><p>I enjoy finding the overlap between business problems and technical solutions. My goal is to turn creative ideas into useful products, with a focus on real people and the challenges they face.</p></div>
+<div class="route"><div class="route-stop"><span class="route-pin gold">UW</span><div class="route-card"><span class="small">WATERLOO, ONTARIO</span><h3>University of Waterloo</h3><p>Honours Bachelor of Computer Science</p><span class="route-date">2026 — 2031 (expected)</span></div></div><div class="route-connector"><span>✈</span></div><div class="route-stop"><span class="route-pin violet">WLU</span><div class="route-card"><span class="small">WATERLOO, ONTARIO</span><h3>Wilfrid Laurier University</h3><p>Honours Bachelor of Business Administration</p><span class="route-date">2026 — 2031 (expected)</span></div></div></div>
+<div class="about-extra"><div><span class="small">WHERE IT STARTED</span><h3>Corpus Christi Catholic Secondary School</h3><p>2022 — 2026 · Burlington, Ontario</p></div><div><span class="small">A LITTLE MORE ABOUT ME</span><h3>Creativity meets analytical thinking.</h3><p>I've created more than 100 videos, experimenting with editing, colour correction, sound and storytelling. I bring the same curiosity to design, programming and business strategy.</p></div></div>
+</section>
+<section class="section project-section" id="projects"><div class="section-label"><span class="label-dot"></span> PROJECT DESTINATIONS</div><div class="section-heading"><h2>Ideas in<br><em>motion.</em></h2><p>Three projects that show how I connect technical problem-solving with business and real-world challenges.</p></div>
+<div class="project-grid">
+<article class="project"><div class="project-art sync-art" data-tilt aria-hidden="true"><div class="mini-window"><div class="mini-bar"><i></i><i></i><i></i><span>COURSESYNC</span></div><div class="mini-content"><div class="mini-side"></div><div class="mini-board"><div class="mini-line"></div><div class="mini-line two"></div><div class="mini-cards"><i></i><i></i><i></i></div><div class="mini-calendar"></div></div></div></div><div class="art-sticker">✧</div></div><div class="project-info"><span class="project-tag">PRODUCT DEVELOPMENT · IN PROGRESS</span><h3>CourseSync</h3><p>An academic organizer designed to turn course outlines into a personalized dashboard, actionable to-do list, calendar, grade tracker and study plan.</p><div class="project-links"><button class="text-button" data-project="coursesync">View project details</button></div></div></article>
+<article class="project"><div class="project-art schedule-art" data-tilt aria-hidden="true"><div class="schedule-paper"><div class="schedule-title">STUDENT SCHEDULE</div><div class="schedule-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="schedule-footer">Constraint-based scheduling</div></div><div class="art-sticker">JAVA</div></div><div class="project-info"><span class="project-tag">JAVA · HIGH SCHOOL CAPSTONE</span><h3>Automated High School Schedule Generator</h3><p>A Java program that uses student, teacher and classroom data to create schedules, manage course choices, prevent double-booking conflicts and flag unresolved issues.</p><div class="project-links"><button class="text-button" data-project="schedule">View project details</button><a class="text-button" href="https://github.com/sahasra-penumadu/Automated-High-School-Schedule-Generator-" target="_blank" rel="noopener noreferrer">GitHub repository</a></div></div></article>
+<article class="project"><div class="project-art case-art" data-tilt><div class="case-cover"><img src="assets/live-case-cover.jpg" alt="Coca-Cola Laro Nights presentation cover"></div><div class="art-sticker case-sticker">BU111</div></div><div class="project-info"><span class="project-tag">BUSINESS STRATEGY · FALL 2026</span><h3>Coca-Cola Laro Nights</h3><p>A Laurier live case team proposal to grow weekly Coca-Cola consumption among Filipino Gen Z newcomers through culturally relevant basketball events and rewards.</p><div class="project-links"><button class="text-button" data-project="livecase">View project details</button><a class="text-button" href="assets/coca-cola-laro-nights.pdf" target="_blank" rel="noopener noreferrer">View presentation (PDF)</a></div></div></article>
+</div></section>
+<section class="section experience-section" id="experience-section"><div class="section-label"><span class="label-dot"></span> WORK &amp; LEADERSHIP</div><div class="section-heading"><h2>People make<br><em>the journey.</em></h2><p>My experience has taught me to communicate clearly, lead with empathy, and solve problems collaboratively.</p></div>
+<div class="experience-list">
+<article class="experience-item"><div class="experience-mark kumon-mark" aria-hidden="true">K</div><div><span class="small">JAN 2023 — MAY 2026 · EMPLOYMENT</span><h3>Math &amp; English Tutor</h3><div class="org-name">Kumon</div><p>Tutored 10+ students weekly, graded 80+ worksheets per month, tracked learning progress, and adapted explanations and feedback to each student.</p></div><div class="experience-stat"><strong>10+</strong><span>students weekly</span></div></article>
+<article class="experience-item"><div class="experience-mark loc-mark" aria-hidden="true">LOC</div><div><span class="small">2024 — 2026 · STUDENT LEADERSHIP</span><h3>Senior Executive</h3><div class="org-name">Leaders of Corpus</div><p>Collaborated on 20+ school events including a 400+ student pep rally and orientation for 100+ incoming students. Helped coordinate 35 volunteers, design promotional materials, and make activities more inclusive.</p></div><div class="experience-stat"><strong>20+</strong><span>school events</span></div></article>
+<article class="experience-item"><div class="experience-mark deca-mark" aria-hidden="true">◇</div><div><span class="small">2023 — 2025 · BUSINESS COMPETITION</span><h3>DECA Member</h3><div class="org-name">DECA</div><p>Analyzed business cases, developed strategic recommendations and presented solutions to competition judges, building confidence in business decision-making and public speaking.</p></div></article>
+<article class="experience-item"><div class="experience-mark volunteer-mark" aria-hidden="true">♡</div><div><span class="small">COMMUNITY INVOLVEMENT</span><h3>Volunteer Tutor &amp; Camp Leader</h3><div class="org-name">GSSYA, school tutoring, Joseph Brant &amp; Ireland House museums</div><p>Provided personalized tutoring and led educational activities for children. Adapted activities and learning approaches to encourage participation and inclusion.</p></div><div class="experience-stat"><strong>200+</strong><span>volunteer hours overall</span></div></article>
+</div>
+<div class="beyond-classroom"><span class="small">BEYOND THE CLASSROOM</span><div class="beyond-grid"><div><h3>Video editing</h3><p>100+ videos; visual storytelling, sound design and digital creativity.</p></div><div><h3>Art Club</h3><p>Helped lead the design and creation of two large school murals.</p></div><div><h3>Badminton</h3><p>Represented my high school team and reached the HCAA finals.</p></div></div></div>
+</section>
+<section class="section toolkit-section" id="skills-section"><div class="section-label"><span class="label-dot"></span> THE TOOLKIT</div><div class="section-heading"><h2>Business meets<br><em>technology.</em></h2><p>I bring a mix of analytical thinking, technical foundations and the people skills to communicate ideas effectively.</p></div>
+<div class="toolkit-grid">
+<article class="toolkit-card"><div class="toolkit-symbol">〈/〉</div><h3>Technical</h3><div class="skill-chips"><span>Java</span><span>Python</span><span>JavaScript</span><span>HTML / CSS</span><span>C++</span><span>Racket / DrRacket</span></div></article>
+<article class="toolkit-card"><div class="toolkit-symbol">▥</div><h3>Business &amp; analytical</h3><div class="skill-chips"><span>Market research</span><span>Budgeting</span><span>Strategic planning</span><span>Quantitative reasoning</span><span>Problem-solving</span><span>Business case analysis</span></div></article>
+<article class="toolkit-card"><div class="toolkit-symbol">✦</div><h3>Interpersonal &amp; creative</h3><div class="skill-chips"><span>Communication</span><span>Team collaboration</span><span>Leadership</span><span>Presentation skills</span><span>Organization</span><span>Digital design</span><span>Video editing</span></div></article>
+</div></section>
+<section class="section stamp-section" id="stamps"><div class="section-label"><span class="label-dot"></span> AWARDS &amp; RECOGNITION</div><div class="section-heading"><h2>Collecting<br><em>milestones.</em></h2><p>A record of academic achievement, leadership, mathematics and community service.</p></div><div class="stamp-grid award-grid">
+<article class="stamp-card"><div class="stamp-graphic gold-stamp" data-tilt><span>PRESIDENT'S</span><strong>✦</strong><span>GOLD</span></div><div><span class="small">ENTRANCE SCHOLARSHIP · AUG 2026</span><h3>President's Gold Scholarship</h3><p class="award-issuer">Wilfrid Laurier University · Lazaridis School of Business &amp; Economics</p><p>Merit-based entrance scholarship awarded to students with an entrance average of 95% or higher, valued at $4,000 annually for domestic students.</p></div></article>
+<article class="stamp-card"><div class="stamp-graphic one" data-tilt><span>NOMINEE</span><strong>✦</strong><span>SCHULICH</span></div><div><span class="small">SCHOLARSHIP NOMINATION · JAN 2026</span><h3>Schulich Leader Scholarship Nominee</h3><p class="award-issuer">Corpus Christi Catholic Secondary School</p><p>Selected by my high school as a nominee for the Schulich Leader Scholarship, recognizing academic excellence, leadership, entrepreneurial potential and a passion for innovation in STEM.</p></div></article>
+<article class="stamp-card"><div class="stamp-graphic three" data-tilt><span>MATHEMATICS</span><strong>∑</strong><span>TOP 25%</span></div><div><span class="small">CERTIFICATE OF DISTINCTION · DEC 2025</span><h3>Canadian Senior Mathematics Contest (CSMC)</h3><p class="award-issuer">University of Waterloo · CEMC</p><p>Placed in the top 25% of participants, demonstrating strong mathematical reasoning, analytical thinking and problem-solving skills.</p></div></article>
+<article class="stamp-card"><div class="stamp-graphic two" data-tilt><span>LYNX</span><strong>25%</strong><span>TOP QUARTILE</span></div><div><span class="small">FIRST QUARTILE PERFORMANCE · OCT 2025</span><h3>Canadian Lynx Mathematical Competition (CLMC)</h3><p class="award-issuer">Canadian Mathematical Society (CMS)</p><p>Ranked in the top 25% of competitors and second in my school, showcasing quantitative skills and mathematical reasoning.</p></div></article>
+<article class="stamp-card"><div class="stamp-graphic one" data-tilt><span>SUBJECT</span><strong>✧</strong><span>AWARDS</span></div><div><span class="small">HIGHEST-GRADE AWARDS</span><h3>Academic Subject Awards</h3><p class="award-issuer">Corpus Christi Catholic Secondary School</p><p>Recognized for earning the highest grades in Business, Computer Science, ICT, Chemistry and Visual Arts.</p></div></article>
+<article class="stamp-card"><div class="stamp-graphic three" data-tilt><span>HONOUR</span><strong>✦</strong><span>ROLL</span></div><div><span class="small">2022 — 2026</span><h3>Honour Roll</h3><p>Recognized for consistent academic achievement throughout Grades 9–12.</p></div></article>
+<article class="stamp-card"><div class="stamp-graphic gold-stamp" data-tilt><span>GOLD</span><strong>200+</strong><span>HOURS</span></div><div><span class="small">COMMUNITY SERVICE</span><h3>Gold Volunteer Certificate</h3><p>Recognized for completing more than 200 hours of volunteer service and contributing to my community.</p></div></article>
+</div></section>
+<section class="contact-section" id="contact"><div class="contact-content"><span class="section-label">NEXT STOP</span><h2>Let's build something<br><em>worth exploring.</em></h2><p>Seeking Summer 2027 internships and co-op opportunities where I can combine business, creativity, and technology.</p><a class="solid" href="https://www.linkedin.com/in/sahasra-penumadu" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a><a class="contact-link" href="https://github.com/sahasra-penumadu" target="_blank" rel="noopener noreferrer">GitHub</a><a class="contact-link" href="mailto:sahasra.penumadu07@gmail.com">Email me</a><p class="contact-note">Burlington / Waterloo, Ontario · Canada</p></div><div class="contact-art" aria-hidden="true"><span>✳</span><div>SAHASRA<br>PENUMADU</div><small>THE JOURNEY CONTINUES</small></div></section>
+</main>
+<footer><a href="#home">SP / PORTFOLIO</a><span>© 2026 Sahasra Penumadu</span><a href="#home">Back to top</a></footer>
+<dialog id="projectDialog"><div class="dialog-content"><button id="closeDialog" class="close" aria-label="Close details">×</button><div class="section-label" id="dialogTag"></div><h2 id="dialogTitle"></h2><div id="dialogBody"></div></div></dialog>
+<div id="announcer" class="visually-hidden" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+<script src="experience.js?v=4"></script>
+</body></html>
